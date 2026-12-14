@@ -1,0 +1,23 @@
+html, body { margin: 0; background: transparent; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; overflow: hidden; }
+#stage { position: fixed; inset: 0; }
+#fish { position: absolute; right: 40px; bottom: 40px; width: 280px; transition: transform .3s; }
+#fish svg { width: 100%; filter: drop-shadow(0 6px 12px rgba(0,0,0,.25)); }
+.body { fill: #5aa9e6; } .belly { fill: #f4f8ff; } .tail, .fin { fill: #4b93cc; } .hair { fill: #2f6fb3; }
+.eye { fill: #1c2a44; } .shine { fill: #fff; } .blush { fill: #ff9fb6; opacity: .55; }
+.mouth { fill: #a8324a; stroke: #7a1f33; stroke-width: 2; display: none; }
+.mouth.closed { fill: none; stroke: #1c2a44; stroke-width: 3; stroke-linecap: round; }
+#fish[data-mouth="closed"] .mouth.closed, #fish[data-mouth="small"] .mouth.small, #fish[data-mouth="open"] .mouth.open { display: inline; }
+#fish[data-face="happy"] .eye { ry: 5; } #fish[data-face="sad"] .eye { ry: 8; } #fish[data-face="wide"] .eye { ry: 15; rx: 12; }
+#fish[data-face="sleepy"] .eye { ry: 2; }
+#fish.blink .eye { ry: 1.5; }
+#fish.talking { transform: translateY(-4px); }
+#say { position: absolute; right: 340px; bottom: 90px; max-width: 760px; padding: 18px 24px; border-radius: 18px; background: rgba(20, 34, 60, .82); color: #fff; font-size: 30px; line-height: 1.45; opacity: 0; transform: translateY(8px); transition: opacity .25s, transform .25s; }
+#say.on { opacity: 1; transform: none; }
+#to { font-size: 20px; color: #9fd0ff; margin-bottom: 4px; }
+#mood { position: absolute; right: 40px; bottom: 330px; width: 280px; display: grid; gap: 4px; font-size: 14px; color: #fff; text-shadow: 0 1px 3px #000; }
+.bar { display: grid; grid-template-columns: 36px 1fr; align-items: center; gap: 6px; }
+.track { height: 8px; border-radius: 4px; background: rgba(255,255,255,.2); position: relative; overflow: hidden; }
+.fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; transition: width 1s; }
+.base { position: absolute; top: -2px; bottom: -2px; width: 2px; background: #fff; opacity: .7; }
+#moodline { grid-column: 1 / -1; font-size: 18px; margin-bottom: 4px; }
+#unmute { position: absolute; left: 20px; top: 20px; font-size: 18px; }

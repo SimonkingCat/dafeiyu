@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>大肥鱼浮层</title>
+<link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+<!-- OBS：添加「浏览器」源，地址 http://127.0.0.1:8096/overlay.html，宽 1920 高 1080，勾上「通过 OBS 控制音频」就能把她的声音接进直播。 -->
+<div id="stage">
+  <div id="fish" data-face="" data-mouth="closed">
+    <svg viewBox="0 0 240 200" aria-hidden="true">
+      <!-- 自己画的占位形象（MIT，随便改）。想换立绘：把这个 svg 换成你的图层，按 data-face / data-mouth 切图即可 -->
+      <path class="tail" d="M198 96 C222 70 236 74 232 92 C228 104 214 104 208 108 C216 114 230 116 230 130 C226 146 208 138 196 118 Z"/>
+      <ellipse class="body" cx="112" cy="112" rx="96" ry="74"/>
+      <ellipse class="belly" cx="102" cy="138" rx="70" ry="38"/>
+      <path class="fin" d="M120 168 C132 192 150 194 146 172 Z"/>
+      <path class="hair" d="M30 92 C40 40 120 22 176 58 C150 48 120 50 104 62 C92 48 60 52 30 92 Z"/>
+      <g class="eyes">
+        <ellipse class="eye l" cx="78" cy="100" rx="10" ry="12"/><ellipse class="eye r" cx="134" cy="100" rx="10" ry="12"/>
+        <circle class="shine" cx="81" cy="96" r="3"/><circle class="shine" cx="137" cy="96" r="3"/>
+      </g>
+      <ellipse class="blush" cx="62" cy="122" rx="10" ry="5"/><ellipse class="blush" cx="152" cy="122" rx="10" ry="5"/>
+      <path class="mouth closed" d="M96 126 Q106 134 116 126"/>
+      <ellipse class="mouth small" cx="106" cy="129" rx="7" ry="4"/>
+      <ellipse class="mouth open" cx="106" cy="131" rx="10" ry="9"/>
+    </svg>
+  </div>
+  <div id="say"><div id="to"></div><div id="text"></div></div>
+  <div id="mood"></div>
+  <button id="unmute" hidden>点一下开声音</button>
+  <audio id="voice"></audio>
+</div>
+<script src="overlay.js"></script>
+</body>
+</html>

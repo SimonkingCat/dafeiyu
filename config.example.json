@@ -1,0 +1,29 @@
+{
+  "dataDir": "data",
+  "knowledgeDir": "examples/knowledge",
+  "ownerIds": [],
+  "persona": {"name": "大肥鱼"},
+  "llm": {
+    "type": "openai",
+    "baseUrl": "https://api.deepseek.com",
+    "apiKeyEnv": "DEEPSEEK_API_KEY",
+    "models": ["deepseek-chat"]
+  },
+  "tts": [
+    {"type": "edge-tts", "voice": "zh-CN-XiaoxiaoNeural", "rate": "+2%", "pitch": "+4Hz"}
+  ],
+  "chat": {"type": "console"},
+  "game": {"type": "file", "file": "examples/game-state.json", "name": "示例游戏", "topics": ["首领", "竹林"]},
+  "web": {"host": "127.0.0.1", "port": 8096},
+  "replyToDanmu": true,
+  "sendDanmu": false,
+  "maxSilenceSeconds": 120,
+  "ctxChars": 1800,
+  "ctxBudgetTokens": 7000,
+  "sensitiveWordsFile": null,
+  "cooldownTopics": [
+    {"k": "follow", "name": "请大家点关注", "re": "点个?关注", "minutes": 60}
+  ],
+  "dropPatterns": [],
+  "replaceWords": {}
+}

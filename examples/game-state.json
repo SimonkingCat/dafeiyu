@@ -1,0 +1,12 @@
+{
+  "name": "示例游戏",
+  "scene": "第二章 竹林",
+  "doing": "在跟首领「竹影」打第三把",
+  "bossActive": true,
+  "fightSecs": 95,
+  "deathCount": 3,
+  "facts": {"今天的进度": "第一章打完了，第二章到了首领门口"},
+  "events": [
+    {"id": "demo-1", "text": "第二章的首领「竹影」出现了！", "priority": 6}
+  ]
+}

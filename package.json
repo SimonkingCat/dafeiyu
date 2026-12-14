@@ -1,0 +1,17 @@
+{
+  "name": "dafeiyu",
+  "version": "0.1.0",
+  "description": "大肥鱼：器官化的 AI 直播主播大脑（记忆、心情、欲望、主动开口、语音、浮层、B 站弹幕）",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {".": "./src/index.mjs"},
+  "bin": {"dafeiyu": "bin/dafeiyu.mjs"},
+  "scripts": {
+    "start": "node bin/dafeiyu.mjs",
+    "test": "node --test"
+  },
+  "engines": {"node": ">=20"},
+  "optionalDependencies": {"ws": "^8.18.0"},
+  "keywords": ["vtuber", "ai-vtuber", "live-streaming", "bilibili", "danmaku", "llm", "deepseek", "tts", "memory", "chinese"],
+  "license": "MIT"
+}
