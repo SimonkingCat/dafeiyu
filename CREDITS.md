@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Node.js | 运行环境（≥20） | MIT | https://nodejs.org |
 | ws | B 站弹幕插件的 WebSocket 客户端（可选依赖，`npm install` 时装） | MIT | https://github.com/websockets/ws |
-| edge-tts（Python 命令行） | 语音插件 `edge-tts`：调用你自己装的命令，不打包 | GPL-3.0（以仓库为准） | https://github.com/rany2/edge-tts |
+| edge-tts（Python 命令行） | 语音插件 `edge-tts`：调用你自己装的命令，不打包 | LGPL-3.0（其中 srt.py 一个文件是 MIT，以仓库为准） | https://github.com/rany2/edge-tts |
 | 微软 Edge 在线朗读服务 | edge-tts 背后的在线服务，不需要 key | 以微软服务条款为准 | — |
 | DeepSeek 开放平台 | 默认的大模型接口（OpenAI 兼容格式），用你自己的 key | 以 DeepSeek 开放平台用户协议为准 | https://platform.deepseek.com |
 | OpenAI 兼容接口格式 | 大模型、向量插件都按这个格式发请求，可以换任何兼容的服务 | — | https://platform.openai.com/docs/api-reference |
